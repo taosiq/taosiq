@@ -2,7 +2,7 @@
 
 Software developer based in Istanbul. I build AI systems (RAG agents, LLM-powered apps, computer vision) and full-stack web and mobile platforms. Computer Science graduate of the National University of Sciences and Technology (NUST), now pursuing an MSc in Industrial Engineering at Beykent University.
 
-**Portfolio:** [muhammad-taosiq-portfolio.vercel.app](https://muhammad-taosiq-portfolio.vercel.app)
+**Portfolio:** [https://muhammad-taosiq-portfolio.vercel.app/)
 
 ## Selected Projects
 
