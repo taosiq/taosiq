@@ -2,7 +2,7 @@
 
 Software developer based in Istanbul. I build AI systems (RAG agents, LLM-powered apps, computer vision) and full-stack web and mobile platforms. Computer Science graduate of the National University of Sciences and Technology (NUST), now pursuing an MSc in Industrial Engineering at Beykent University.
 
-**Portfolio:** [https://muhammad-taosiq-portfolio.vercel.app/)
+**Portfolio:** [muhammad-taosiq-portfolio.vercel.app](https://muhammad-taosiq-portfolio.vercel.app/)
 
 ## Selected Projects
 
@@ -13,8 +13,8 @@ Software developer based in Istanbul. I build AI systems (RAG agents, LLM-powere
 | [AI Trade Journal](https://github.com/taosiq/trade-journal) ([live](https://ai-trade-journal-omega.vercel.app)) | Trading journal and analytics platform with real-time market data and LLM-driven trade analysis and discipline scoring | Next.js, TypeScript, Supabase, PostgreSQL, Groq API, Recharts |
 | [Skill Exchange Platform](https://github.com/taosiq/p2pskillx) | Peer-to-peer skill exchange mobile app with a time-based credit system and role-based admin panel (final year project) | React Native, Node.js, Firebase, Expo |
 | [Brain Tumor Detection](https://github.com/taosiq/Brain-Tumor-Detection-Project) | MRI brain tumor classification with ResNet50 transfer learning: 97.81% validation accuracy, 0.99 weighted F1 | Python, TensorFlow, Keras, OpenCV |
-| [ASL Recognition](https://github.com/taosiq/American-Sign-Language) | Real-time American Sign Language recognition trained on a custom Roboflow dataset | Python, PyTorch, YOLOv8 |
-| [Shams Rims Website](https://github.com/taosiq/Shams-Rims) | Responsive business website with a filterable product catalog for a US client (freelance) | React, Bootstrap, CSS |
+| [ASL Recognition](https://github.com/taosiq/American-Sign-Language) | American Sign Language hand-sign detection, YOLOv8s fine-tuned on a custom Roboflow dataset | Python, PyTorch, YOLOv8 |
+| [Shams Rims Website](https://github.com/taosiq/Shams-Rims) | Responsive business website with a filterable photo gallery for a US client (freelance) | React, React Router, CSS |
 
 ## Experience
 
